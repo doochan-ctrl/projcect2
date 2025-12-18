@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>오두찬의 프로필</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header>
+    <h1>오두찬</h1>
+    <nav>
+      <a href="#home">홈</a> |
+      <a href="#about">소개</a> |
+      <a href="#contact">연락처</a>
+    </nav>
+  </header>
+
+  <!-- 메인 -->
+  <main>
+    <!-- 자기소개 섹션 -->
+    <section id="about">
+      <img src="profile.jpg" alt="프로필 사진" width="200">
+      <p>안녕하세요! 저는 <strong>열정적이고 창의적인 사람</strong>입니다.</p>
+    </section>
+
+    <!-- 좋아하는 것 목록 -->
+    <section>
+      <h3>내가 좋아하는 것</h3>
+      <ul>
+        <li>당구</li>
+        <li>여행</li>
+        <li>음악 감상</li>
+      </ul>
+    </section>
+
+    <!-- 이력/경력 -->
+    <section>
+      <h3>오두찬/경력</h3>
+      <table border="1" cellspacing="0" cellpadding="5">
+        <tr>
+          <th>연도</th>
+          <th>내용</th>
+        </tr>
+        <tr>
+          <td>2024</td>
+          <td>당구선수</td>
+        </tr>
+        <tr>
+          <td>2025</td>
+          <td>첫 대회성적</td>
+        </tr>
+        <tr>
+          <td>2025</td>
+          <td>코딩 공부중</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 좋아하는 영상 -->
+    <section>
+  <h3>좋아하는 영상</h3>
+  <iframe width="560" height="315" 
+          src="https://www.youtube.com/embed/zX82W8hT1FQ" 
+          title="좋아하는 유튜브 영상"
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin" 
+          allowfullscreen>
+  </iframe>
+</section>
+
+
+    <!-- 문의하기 -->
+    <section id="contact">
+      <h3>문의하기</h3>
+      <form>
+        <label for="name">이름:</label><br>
+        <input type="text" id="name" name="name" placeholder="이름을 입력하세요"><br><br>
+
+        <label for="email">이메일:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com"><br><br>
+
+        <label for="message">메시지:</label><br>
+        <textarea id="message" name="message" placeholder="메시지를 입력하세요"></textarea><br><br>
+
+        <button type="submit">전송하기</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer>
+    <p>Copyright © 2025 오두찬. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
